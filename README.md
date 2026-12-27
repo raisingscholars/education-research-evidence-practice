@@ -1,5 +1,5 @@
 # Education Research, Evidence & Practice
-
+![Education Research, Evidence & Practice](project-cover.png.png)
 ## From Classroom Observation to Evidence-Informed Education Improvement
 
 ### Project Overview
