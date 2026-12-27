@@ -6,11 +6,11 @@
 
 This independent professional portfolio project demonstrates how structured lesson observation, evidence analysis and instructional coaching can support teacher professional development and school improvement.
 
-It explores how evidence gathered during classroom observation can be interpreted, translated into practical recommendations and used to strengthen teaching and learning.
+It explores how classroom evidence can be interpreted, translated into practical recommendations and used to strengthen teaching and learning.
 
-The project uses a fictional Form 1 Biology lesson and simulated observation data.
+The project uses a fictional Form 1 Biology lesson and simulated observation data. It is an independently developed portfolio project and is not affiliated with PEAS Zambia or any other employer or institution.
 
-## Project Objectives
+### Project Objectives
 
 - Demonstrate a structured approach to classroom lesson observation.
 - Assess teaching and learning practices using an 11-indicator framework.
@@ -18,52 +18,60 @@ The project uses a fictional Form 1 Biology lesson and simulated observation dat
 - Translate findings into practical teacher development actions.
 - Demonstrate how evidence-informed coaching can support continuous improvement.
 
-## Project Components
+### Project Components
 
-### 01. Project Overview
-Introduces the project purpose, scope, methodology and professional learning objectives.
+**01. Project Overview**
 
-### 02. Lesson Observation Tool
-An independently developed Excel-based tool for recording classroom observation evidence, assessing teaching practices and identifying development priorities.
+Background, purpose, objectives and scope of the portfolio project.
 
-### 03. Evidence Analysis
-A report interpreting simulated classroom observation findings and translating them into practical recommendations.
+**02. Lesson Observation Tool**
 
-### 04. Teacher Development Action Plan
-A structured approach to converting observation findings into targeted professional development and follow-up actions.
+An independently developed Excel-based tool for assessing classroom practice across 11 teaching and learning indicators.
 
-## Methodology
+**03. Evidence Analysis Report**
 
-The project follows a practical improvement cycle:
+A structured analysis of simulated observation findings, highlighting strengths, development priorities and recommendations.
 
-1. Observe classroom teaching and learning.
-2. Record evidence against defined indicators.
-3. Analyse strengths and areas requiring development.
-4. Agree on practical improvement actions.
-5. Support implementation and review progress.
+**04. Teacher Development Action Plan**
 
-## Key Competencies Demonstrated
+Practical professional development actions linked to identified instructional priorities.
 
-- Education research and evidence-informed practice
-- Lesson observation and instructional leadership
-- Education quality assurance
-- Teaching and learning assessment
-- Data interpretation and analysis
-- Teacher professional development
-- Instructional coaching
-- School improvement planning
+**05. Project Reflection & Professional Learning**
 
-## Independence and Data Disclaimer
+Professional insights, lessons learned and reflections on evidence-informed education improvement.
+
+### Methodology
+
+The project uses a fictional classroom scenario involving a Form 1 Biology lesson on ecosystems. Simulated observation data is used to demonstrate evidence collection, scoring, interpretation and the development of targeted teacher support actions.
+
+The exercise illustrates how classroom observation can contribute to a continuous improvement cycle:
+
+1. Observe teaching and learning.
+2. Gather structured evidence.
+3. Analyse strengths and development needs.
+4. Agree on targeted support actions.
+5. Reflect and review progress.
+
+### Skills Demonstrated
+
+- Lesson observation and instructional assessment.
+- Evidence gathering and analysis.
+- Teacher professional development.
+- Instructional coaching and feedback.
+- Education quality assurance.
+- Data-informed decision-making.
+- Professional reflection and continuous improvement.
+
+### Independence and Data Disclaimer
 
 This is an independently developed professional portfolio project undertaken for learning, professional development and demonstration purposes.
 
-The school, teacher, classroom scenario, observation records, scores, findings and recommendations are entirely fictional and simulated.
+All school, teacher, classroom and observation details are fictional and simulated. No PEAS Zambia or other employer data, internal records, templates or confidential materials have been used.
 
-No organisational, institutional, school-level, teacher-level or learner-level data has been sourced from, extracted from or reproduced from PEAS Zambia or any other organisation.
+This project is not commissioned, sponsored, endorsed or affiliated with PEAS Zambia or any other institution. It does not represent an official institutional assessment, monitoring exercise or programme report.
 
-This project is not commissioned, sponsored, endorsed or affiliated with PEAS Zambia or any other employer or educational institution. It does not represent an official institutional assessment, monitoring exercise or programme report.
+### Author
 
-## Author
+**Elliot K. Ngosa**
 
-Elliot Kalunga Ngosa  
-Education Programme Management | Education Systems Strengthening | Teacher Development | Research & Evidence-Informed Practice
+Education Programme Management | Education Systems Strengthening | Teacher Development | Research, Evidence & Practice
