@@ -19,7 +19,19 @@ The project uses a fictional Form 1 Biology lesson and simulated observation dat
 - Demonstrate how evidence-informed coaching can support continuous improvement.
 
 ### Project Components
+## Download Project Resources
 
+Explore the practical tools and supporting evidence developed for this independent portfolio project.
+
+### 1. Structured Lesson Observation Tool
+An Excel-based observation framework covering 11 teaching and learning indicators, with scoring guidance, an action plan and a summary dashboard.
+
+[Download the Lesson Observation Tool](02_Lesson_Observation_Tool/Education_Research_Evidence_Practice_Lesson_Observation_Tool_INDEPENDENT_PORTFOLIO.xlsx)
+
+### 2. Evidence Analysis Report
+A professional report analysing the simulated classroom observation findings, identifying strengths, development priorities and recommendations for teacher support.
+
+[Download the Evidence Analysis Report](03_Evidence_Analysis/Education_Evidence_Analysis_Report_INDEPENDENT_PORTFOLIO.pdf)
 **01. Project Overview**
 
 Background, purpose, objectives and scope of the portfolio project.
@@ -61,6 +73,23 @@ The exercise illustrates how classroom observation can contribute to a continuou
 - Education quality assurance.
 - Data-informed decision-making.
 - Professional reflection and continuous improvement.
+
+## Download Project Resources
+
+The following resources provide practical examples of the tools and analysis developed for this independent portfolio project.
+
+### 1. Structured Lesson Observation Tool
+
+An Excel-based framework covering 11 teaching and learning indicators, scoring guidance, an action plan and a summary dashboard.
+
+[Download the Lesson Observation Tool](02_Lesson_Observation_Tool/Education_Research_Evidence_Practice_Lesson_Observation_Tool_INDEPENDENT_PORTFOLIO.xlsx)
+
+### 2. Evidence Analysis Report
+
+A report analysing simulated classroom observation findings, identifying strengths, development priorities and recommendations for teacher support.
+
+[Download the Evidence Analysis Report](03_Evidence_Analysis/Education_Evidence_Analysis_Report
+INDEPENDENT_PORTFOLIO.pdf)
 
 ### Independence and Data Disclaimer
 
