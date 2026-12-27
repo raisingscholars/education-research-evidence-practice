@@ -26,7 +26,7 @@ Explore the practical tools and supporting evidence developed for this independe
 ### 1. Structured Lesson Observation Tool
 An Excel-based observation framework covering 11 teaching and learning indicators, with scoring guidance, an action plan and a summary dashboard.
 
-[Download the Lesson Observation Tool](02_Lesson_Observation_Tool/Education_Research_Evidence_Practice_Lesson_Observation_Tool_INDEPENDENT_PORTFOLIO.xlsx)
+[Download the Lesson Observation Tool](02_Lesson_Observation_Tool/Education_Research_Evidence_Practice_Lesson_Observation_Tool.xlsx)
 
 ### 2. Evidence Analysis Report
 A professional report analysing the simulated classroom observation findings, identifying strengths, development priorities and recommendations for teacher support.
