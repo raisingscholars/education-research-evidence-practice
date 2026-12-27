@@ -7,3 +7,7 @@ The workbook demonstrates how structured classroom observation can be used to as
 The workbook uses a fictional classroom scenario and simulated data.
 
 All school, teacher and observation details are fictional. No PEAS Zambia or other institutional data has been used.
+
+## Download the Excel Observation Tool
+
+[Download the Lesson Observation Tool](./Education_Research_Evidence_Practice_Lesson_Observation_Tool.xlsx)
